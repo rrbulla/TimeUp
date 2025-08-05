@@ -1,0 +1,6 @@
+@TimeUp_HostAddress = http://localhost:5081
+
+GET {{TimeUp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
